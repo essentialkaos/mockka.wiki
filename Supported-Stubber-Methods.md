@@ -1,3 +1,7 @@
+#### Supported Languages
+
+Currently we support `en` (English) and `ru` (Russian) languages.
+
 #### Methods
 
 * `Query "name"` return query value from request

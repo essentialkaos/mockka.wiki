@@ -1,6 +1,6 @@
 #### Supported Languages
 
-Currently we support `en` (English) and `ru` (Russian) languages.
+Currently we support `en` (_English_) and `ru` (_Russian_) languages.
 
 #### Methods
 

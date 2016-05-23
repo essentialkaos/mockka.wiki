@@ -1,4 +1,4 @@
-#### Supported Languages
+#### Supported languages
 
 Currently we support `en` (_English_) and `ru` (_Russian_) languages.
 

@@ -5,9 +5,9 @@ Currently we support `en` (_English_) and `ru` (_Russian_) languages.
 #### Methods
 
 * `Query "name"` return query value from request
-* `QueryIs "name" "value"` if query have given value
+* `QueryIs "name" "value"` return true if query have given value
 * `Header "name"` return header value from request
-* `HeaderIs "name" "value"` if header have given value
+* `HeaderIs "name" "value"` return true if header have given value
 * `Brand "lang"` generates brand name
 * `Character "lang"` generates random character in the given language
 * `Characters "lang"` generates from 1 to 5 characters in the given language
